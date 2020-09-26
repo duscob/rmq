@@ -7,6 +7,9 @@
 
 #include "rmqrmm/RMQRMM64.h"
 
+using namespace std;
+using namespace rmqrmm;
+
 bool RMQRMM64::TRACE = false;
 bool RMQRMM64::RUNTEST = false;
 bool RMQRMM64::SHOW_SIZE = false;
