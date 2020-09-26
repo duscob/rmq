@@ -5,7 +5,7 @@
  *      Author: hector
  */
 
-#include "includes/RMQRMM64.h"
+#include "rmqrmm/RMQRMM64.h"
 
 bool RMQRMM64::TRACE = false;
 bool RMQRMM64::RUNTEST = false;

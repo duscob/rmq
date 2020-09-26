@@ -26,9 +26,9 @@ include_directories(${COMMON_INCLUDES})
 
 
 set(SOURCE_FILES
-        ${PROJECT_SOURCE_DIR}/includes/Basic_rmq.h
-        ${PROJECT_SOURCE_DIR}/includes/Basic_rmq.cpp
-        ${PROJECT_SOURCE_DIR}/includes/RMQRMM64.h
-        ${PROJECT_SOURCE_DIR}/RMQRMM64.cpp)
+        ${PROJECT_SOURCE_DIR}/include/rmqrmm/Basic_rmq.h
+        ${PROJECT_SOURCE_DIR}/src/Basic_rmq.cpp
+        ${PROJECT_SOURCE_DIR}/include/rmqrmm/RMQRMM64.h
+        ${PROJECT_SOURCE_DIR}/src/RMQRMM64.cpp)
 
 add_library(rmqrmm ${SOURCE_FILES})
