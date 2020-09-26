@@ -9,7 +9,7 @@
 //	./rmqrmmBP 1000000 1 pathFileStructure.rmq 10000 0 0 10000 fileResults.txt pathResult/ 0
 //
 
-#include "includes/RMQRMM64.h"
+#include "rmqrmm/RMQRMM64.h"
 
 using namespace std;
 using namespace rmqrmm;

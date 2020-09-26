@@ -32,3 +32,11 @@ set(SOURCE_FILES
         ${PROJECT_SOURCE_DIR}/src/RMQRMM64.cpp)
 
 add_library(rmqrmm ${SOURCE_FILES})
+
+
+if (rmqrmm_build_tests)
+    enable_testing()
+
+    add_executable(rmqrmmBP test/rmqrmmBP.cpp)
+    target_link_libraries(rmqrmmBP LINK_PUBLIC rmqrmm)
+endif ()
