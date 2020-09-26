@@ -1,5 +1,7 @@
 rmq library
 ===========
+> **NOTE** This project is a fork from https://github.com/hferrada/rmq . 
+> We add CMake configuration and a "standard" structure for a library.
 
 This code creates a data structure to compute, in constant time, the RMQ(i,j) on an array 
 of integers. The size of the structure is between 2.02n to 2.3n bits (depend on the 
