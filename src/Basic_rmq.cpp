@@ -1,4 +1,4 @@
-#include "Basic_rmq.h"
+#include "rmqrmm/Basic_rmq.h"
 
 namespace rmqrmm {
 	// sets bit i-ht in e (left to right)

@@ -5,7 +5,10 @@
  *      Author: hector
  */
 
-#include "includes/RMQRMM64.h"
+#include "rmqrmm/RMQRMM64.h"
+
+using namespace std;
+using namespace rmqrmm;
 
 bool RMQRMM64::TRACE = false;
 bool RMQRMM64::RUNTEST = false;

@@ -21,8 +21,8 @@
 #define RMQRMM64_H_
 
 #include "Basic_rmq.h"
-using namespace std;
-using namespace rmqrmm;
+
+namespace rmqrmm {
 
 // ___________________________________________________
 // Standard Configuration !
@@ -229,5 +229,7 @@ public:
 
 	void printTree();
 };
+
+} /* namespace rmqrmm */
 
 #endif /* RMQRMM64_H_ */
